@@ -10,7 +10,7 @@ Page({
       .select('#gl')
       .node()
       .exec((res) => {
-        const canvas = THREE.Canvas(res[0].node)
+        const canvas = new THREE.Canvas(res[0].node)
         //编写THREE代码
       })
   },
